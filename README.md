@@ -9,6 +9,7 @@ Small C programs I wrote while learning the language in my first semester (PPS).
 
 /* Factorial of a number using recursion.
    Note: int holds up to 12! safely; anything bigger overflows. */
+
 int fact(int n)
 {
     if (n == 0 || n == 1)
@@ -31,6 +32,7 @@ int main()
 #include <stdio.h>
 
 /* nth Fibonacci number using recursion. */
+
 int fib(int n)
 {
     if (n == 0)
@@ -58,6 +60,7 @@ int main()
 #include <stdio.h>
 
 /* Pointer and double pointer: what each one holds. */
+
 int main()
 {
     int age = 20;
@@ -79,6 +82,7 @@ int main()
 #include <stdio.h>
 
 /* Walking an array with a pointer instead of indexing. */
+
 int main()
 {
     int arr[5] = {5, 1, 2, 3, 4};
@@ -101,7 +105,8 @@ struct student {
     int marks;
 };
 
-/* The struct is passed by value here, so display works on a copy. */
+/* The struct is passed by value here, so display works on a copy.*/
+
 void display(struct student s)
 {
     printf("Roll no: %d\n", s.rollno);
